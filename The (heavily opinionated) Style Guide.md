@@ -1,4 +1,3 @@
-# The (heavily opinionated) Style Guide
 There are certain conventions that should be used within the source code here to keep things consistent.
 > [!IMPORTANT]
 > Note the use of "should" on the line above. These are suggestions. You are strongly recommended to follow these guidelines, but they aren't absolutely required.

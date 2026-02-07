@@ -1,4 +1,3 @@
-# Privacy Policy
 SPP New Tab DOES NOT collect any data whatsoever. The only network connections that the extension makes is to the Google Calendar API to fetch letter days, usage of which is governed by the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy) and [Google APIs Terms of Service](https://developers.google.com/terms).
 
 Source code for SPP New Tab is hosted on GitHub, usage of which is governed by the [GitHub General Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) and [GitHub Terms of Service](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service).

@@ -1,4 +1,3 @@
-# Handling time zone issues
 ![Letter day with the warning emoji next to it](./images/timezone_intro.webp)
 
 SPP New Tab displays a warning emoji (⚠️) next to the letter day if your time zone isn't set to Eastern US ([America/New_York](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones#List)) time. This could mean one of several things, with different troubleshooting steps for each:
